@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="تواصل معنا وأرسل ملاحظاتك حول مشروع المسرح البابلي.">
+  <meta name="theme-color" content="#182b3d">
+  <title>تواصل معنا | المسرح البابلي</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main-content">انتقل إلى المحتوى</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+
+      <a class="brand" href="index.html" aria-label="المسرح البابلي - الصفحة الرئيسية">
+        <span class="brand-mark" aria-hidden="true">𒀭</span>
+        <span>
+          <strong>المسرح البابلي</strong>
+          <small>ذاكرة المكان والفن</small>
+        </span>
+      </a>
+
+      <button class="menu-toggle" type="button"
+        aria-label="فتح قائمة التنقل"
+        aria-expanded="false"
+        aria-controls="main-nav">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="main-nav" id="main-nav" aria-label="القائمة الرئيسية">
+        <a href="index.html">الرئيسية</a>
+        <a href="about.html">عن المسرح</a>
+        <a class="active" href="contact.html" aria-current="page">تواصل معنا</a>
+      </nav>
+
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <section class="page-banner">
+      <div class="container">
+        <p class="section-kicker">نحن نهتم برأيك</p>
+        <h1>تواصل معنا</h1>
+        <p>
+          يسعدنا استقبال أسئلتكم وملاحظاتكم
+          حول مشروع المسرح البابلي.
+        </p>
+      </div>
+    </section>
+
+    <section class="section-space">
+      <div class="container contact-layout">
+
+        <div class="contact-info">
+          <p class="section-kicker">ابقَ على تواصل</p>
+          <h2 class="section-title">يسعدنا سماع رأيك</h2>
+
+          <p>
+            هذا الموقع مشروع تعليمي يهدف إلى التعريف
+            بالمسرح البابلي وأهميته التاريخية والثقافية.
+            يمكنك استخدام النموذج لإرسال ملاحظاتك
+            أو أسئلتك حول محتوى المشروع.
+          </p>
+
+          <div class="contact-detail">
+            <span class="contact-icon" aria-hidden="true">📍</span>
+            <div>
+              <strong>الموقع</strong>
+              <p>مدينة بابل - العراق</p>
+            </div>
+          </div>
+
+          <div class="contact-detail">
+            <span class="contact-icon" aria-hidden="true">🏛</span>
+            <div>
+              <strong>موضوع المشروع</strong>
+              <p>التاريخ والتراث الثقافي</p>
+            </div>
+          </div>
+
+          <div class="contact-detail">
+            <span class="contact-icon" aria-hidden="true">✉</span>
+            <div>
+              <strong>الغرض من النموذج</strong>
+              <p>استقبال الملاحظات والاستفسارات التعليمية</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form-card">
+
+          <h2>أرسل رسالتك</h2>
+          <p class="muted">يرجى ملء الحقول المطلوبة.</p>
+
+          <form id="contact-form" novalidate>
+
+            <div class="form-group">
+              <label for="name">الاسم الكامل</label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="اكتب اسمك"
+                autocomplete="name"
+                required>
+              <small class="field-error" id="name-error"></small>
+            </div>
+
+            <div class="form-group">
+              <label for="email">البريد الإلكتروني</label>
+               <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="example@email.com"
+                autocomplete="email"
+                required>
+              <small class="field-error" id="email-error"></small>
+            </div>
+
+            <div class="form-group">
+              <label for="subject">موضوع الرسالة</label>
+              <input
+                type="text"
+                id="subject"
+                name="subject"
+                placeholder="اكتب موضوع الرسالة"
+                required>
+              <small class="field-error" id="subject-error"></small>
+            </div>
+
+            <div class="form-group">
+              <label for="message">نص الرسالة</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="5"
+                placeholder="اكتب رسالتك هنا..."
+                required></textarea>
+              <small class="field-error" id="message-error"></small>
+            </div>
+
+            <button class="btn btn-primary submit-btn" type="submit">
+              إرسال الرسالة
+            </button>
+
+            <p class="form-note">
+              ملاحظة: هذا نموذج تجريبي لأغراض المشروع،
+              ولا يقوم بإرسال البيانات إلى خادم حقيقي.
+            </p>
+
+            <p class="form-success" id="form-success" aria-live="polite"></p>
+
+          </form>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+
+      <div>
+        <strong>المسرح البابلي</strong>
+        <p>مشروع طلابي تعليمي للتعريف بالتراث الثقافي العراقي.</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="index.html">الرئيسية</a>
+        <a href="about.html">عن المسرح</a>
+        <a href="contact.html">تواصل معنا</a>
+      </div>
+
+      <p class="copyright">
+        © <span class="current-year">2026</span>
+        مشروع المسرح البابلي — جميع الحقوق محفوظة.
+      </p>
+
+    </div>
+  </footer>
+
+</body>
+</html>
