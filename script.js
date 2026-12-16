@@ -6,7 +6,6 @@ document.addEventListener("DOMContentLoaded", function () {
   yearElements.forEach(function (element) {
     element.textContent = new Date().getFullYear();
   });
-
   const menuToggle = document.querySelector(".menu-toggle");
   const mainNav = document.querySelector(".main-nav");
 
