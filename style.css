@@ -476,3 +476,91 @@ textarea {
     transition-duration: 0.01ms !important;
   }
 }
+/* Additional responsive and accessibility improvements */
+
+/* Flexible images */
+img,
+picture,
+video {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Relative units and responsive layout */
+html {
+  font-size: 100%;
+}
+
+body {
+  width: 100%;
+  overflow-x: hidden;
+  font-size: 1rem;
+}
+
+.container {
+  width: min(90%, 70rem);
+  margin-inline: auto;
+}
+
+/* Consistent flexible layouts */
+.intro-grid,
+.story-grid,
+.feature-grid,
+.gallery-grid,
+.contact-layout,
+.footer-inner {
+  min-width: 0;
+}
+
+.feature-card,
+.gallery-item,
+.contact-form-card,
+.story-copy {
+  min-width: 0;
+  overflow-wrap: break-word;
+}
+
+/* Responsive images inside cards */
+.intro-image img,
+.story-image img,
+.gallery-item img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  object-fit: cover;
+}
+
+/* Tablet */
+@media screen and (max-width: 50rem) {
+  .intro-grid,
+  .story-grid,
+  .contact-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .feature-grid,
+  .gallery-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Mobile */
+@media screen and (max-width: 37.5rem) {
+  .feature-grid,
+  .gallery-grid,
+  .quiz-options {
+    grid-template-columns: 1fr;
+  }
+
+  .container {
+    width: 92%;
+  }
+
+  .contact-form-card {
+    padding: 1.25rem;
+  }
+
+  .hero h1 {
+    font-size: clamp(2rem, 8vw, 3rem);
+  }
+}
